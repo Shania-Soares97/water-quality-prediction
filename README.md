@@ -63,8 +63,6 @@ Target Variable:
 * Decision Tree
 * Random Forest
 
-*(Update this list to match the models you actually used.)*
-
 ---
 
 ## 📈 Evaluation Metrics
@@ -84,24 +82,6 @@ Target Variable:
 * NumPy
 * Scikit-learn
 * Matplotlib
-
----
-
-## 🚀 Installation
-
-```bash
-git clone https://github.com/yourusername/water-quality-prediction.git
-
-cd water-quality-prediction
-
-pip install -r requirements.txt
-```
-
----
-
-## ▶️ Usage
-
-Run the notebook or Python script to train and evaluate the models.
 
 ---
 
